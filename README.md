@@ -19,7 +19,7 @@ This repository contains the quantitative models backing the strategic White Pap
 
 ## 📊 Interactive Dashboard
 A live, interactive visualization of the net-back margin waterfall and liability scenarios is available on Tableau Public:
-[Link to your Tableau Dashboard here]
+[https://public.tableau.com/views/KenyaCementCBAMRiskMitigationStrategy-GeoffreyMutuku2026/Dashboard1?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link]
 
 ## 🛠️ Skills & Tools Applied
 * **Financial Modeling:** Net-back margin analysis, CAPEX/OPEX payback modeling, Trade Finance (LC) working capital estimations.
